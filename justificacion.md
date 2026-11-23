@@ -17,7 +17,8 @@
 - Espacio O(N): los arreglos auxiliares se liberan después de intercalar. Los tamaños de los arreglos que existen simultáneamente suman O(N). La pila de recursión ocupa O(log N), por lo que el espacio total es O(N).
 
 ## Ejercicio 8
-- Sin restricciones de órdenes. / Justificación: ...
+- Tiempo O(N · W): utilizamos programación dinámica con tabulación, procesando las cuatro categorías por separado. Para cada categoría recorremos los N productos y, para los que corresponden, recorremos hasta W pesos y un máximo de 3 cantidades posibles. Como las categorías y sus límites son constantes, el tiempo total es O(N · W), cumpliendo la cota exigida.
+- Espacio O(W): utilizamos un arreglo para guardar la mejor satisfacción por peso y una tabla auxiliar de 4 filas para controlar las cantidades de productos de la categoría actual. Como reutilizamos estas estructuras para todas las categorías, el espacio utilizado es O(W), cumpliendo la cota exigida.
 
 ## Ejercicio 9
 - Sin restricciones de órdenes. / Justificación: ...

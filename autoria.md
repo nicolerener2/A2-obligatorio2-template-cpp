@@ -16,7 +16,8 @@
 - Adapté el código de clase.
 
 ## Ejercicio 8
-- Implementación íntegramente propia, sin fuentes externas.
+- Me base en el problema de la mochila 0-1 que se encuentra en las diapositivas de programación dinámica,  adaptandolo para controlar los límites de cada categoría. 
+- Utilicé ChatGPT para aclarar dudas sobre cómo aplicar la tabulación y como implementarla en este caso. 
 
 ## Ejercicio 9
 - Implementación íntegramente propia, sin fuentes externas.

@@ -20,7 +20,8 @@
 - Utilicé ChatGPT para aclarar dudas sobre cómo aplicar la tabulación y como implementarla en este caso. 
 
 ## Ejercicio 9
-- Implementación íntegramente propia, sin fuentes externas.
+- Me basé en el ejemplo de Fibonacci con memoización de las diapositivas de programación dinámica del curso, adaptándolo al problema.
+- Utilicé ChatGPT para comprender mejor cómo funcionan los arrays de tres dimensiones y aclarar dudas sobre la memoización.
 
 ## Ejercicio 10
 - Implementación íntegramente propia, sin fuentes externas.

@@ -50,9 +50,11 @@ Empecé leyendo la letra del ejercicio 8 y vi que pedían programación dinámic
 
 Me costó bastante entender cómo controlar todas las condiciones al mismo tiempo para decidir si convenía comprar un producto o no. Consulté ChatGPT para aclarar mis dudas sobre cómo aplicar la tabulación en este caso. Primero consideré usar una tabla de varias dimensiones, pero me pareció bastante complicada. Después opté por una forma más sencilla, procesando una categoría a la vez y usando dos arrays para guardar las mejores satisfacciones y controlar la cantidad de productos. Finalmente terminé implementando la función.
 
-Faltan implementar pruebas.
+## 2026-11-23 - Nicole Rener
+Ejecuté los casos de prueba para los ejercicios 6, 7 y 8. Los tres pasaron todos los casos disponibles (15/15, 18/18 y 15/15, respectivamente). 
 
-Al terminar el ejercicio 8, empece a leer la letra del ejercicio 9 y a armar su main. Utilicé un array para guardar si nuestro equipo convertía o no en cada ronda y otro para guardar la cantidad de likes de cada penal. Después volví a mirar las diapositivas de programación dinámica y encontré el código de Fibonacci con memoización, que me pareció que podía servir como base para resolver este ejercicio, ya que también necesitaba usar recursión y guardar resultados para no repetir cálculos.
+## 2026-11-23 - Inés García
+Leí la letra del ejercicio 9 y comencé a armar su main. Utilicé un array para guardar si nuestro equipo convertía o no en cada ronda y otro para guardar la cantidad de likes de cada penal. Después volví a mirar las diapositivas de programación dinámica y encontré el código de Fibonacci con memoización, que me pareció que podía servir como base para resolver este ejercicio, ya que también necesitaba usar recursión y guardar resultados para no repetir cálculos.
 
 Empecé a pensar qué información necesitaba para decidir si al arquero le convenía bailar o no. Me di cuenta de que tenía que conocer la ronda actual, la ventaja de goles de nuestro equipo y si el arquero había bailado en la ronda anterior. Para guardar esa información decidí utilizar un array de tres dimensiones, donde cada posición representa la máxima cantidad de likes que se pueden conseguir desde esa situación. ChatGPT me fue de mucha utilidad para entender mejor la implementaciòn y uso de arrays de varias dimensiones. Después hice una función para inicializar la memoria en -1 y comenzar la recursión.
 

@@ -49,3 +49,6 @@ Consulté ChatGPT para comprender mejor el merge sort. Queda pendiente ejecutar 
 Empecé leyendo la letra del ejercicio 8 y vi que pedían programación dinámica con tabulación. Fui a mirar las diapositivas del curso para encontrar algún ejemplo que me sirviera y también repasé los códigos de los ejercicios anteriores. Me di cuenta de que el problema era parecido al de la mochila 0-1, pero agregando límites por categoría. Primero armé el struct Producto con el peso, la satisfacción y la categoría. Después hice el main para organizarme mejor y ver qué funciones iba a necesitar. También guardé todos los productos en un array dinámico.
 
 Me costó bastante entender cómo controlar todas las condiciones al mismo tiempo para decidir si convenía comprar un producto o no. Consulté ChatGPT para aclarar mis dudas sobre cómo aplicar la tabulación en este caso. Primero consideré usar una tabla de varias dimensiones, pero me pareció bastante complicada. Después opté por una forma más sencilla, procesando una categoría a la vez y usando dos arrays para guardar las mejores satisfacciones y controlar la cantidad de productos. Finalmente terminé implementando la función.
+
+## 2026-11-23 - Nicole Rener
+Ejecuté los casos de prueba para los ejercicios 6, 7 y 8. Los tres pasaron todos los casos disponibles (15/15, 18/18 y 15/15, respectivamente). 

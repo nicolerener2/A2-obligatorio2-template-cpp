@@ -21,10 +21,12 @@
 - Espacio O(W): utilizamos un arreglo para guardar la mejor satisfacción por peso y una tabla auxiliar de 4 filas para controlar las cantidades de productos de la categoría actual. Como reutilizamos estas estructuras para todas las categorías, el espacio utilizado es O(W), cumpliendo la cota exigida.
 
 ## Ejercicio 9
-- ## Ejercicio 9
 - Tiempo O(K²): utilizamos programación dinámica con memoización. Para cada ronda consideramos las posibles ventajas de goles y si el arquero bailó anteriormente. Como hay K rondas, hasta K+1 ventajas y 2 posibilidades de baile anterior, tenemos O(K²) estados. Cada estado se calcula una sola vez, ya que guardamos los resultados en la memoria y los reutilizamos.
 - Espacio O(K²): utilizamos un array de tres dimensiones para guardar los resultados de la memoización, con una posición para cada combinación de ronda, ventaja y baile anterior. Además, la recursión ocupa O(K) de espacio en la pila, por lo que el espacio total es O(K²).
 
 ## Ejercicio 10
-- Sin restricciones de órdenes. / Justificación: ...
+- Sin restricciones de órdenes. 
+- Tiempo O(10! · K · L): utilizamos backtracking de optimización. Como hay a lo sumo 10 letras distintas y no se pueden repetir dígitos, existen como máximo 10! asignaciones completas. Para cada asignación, procesar las palabras requiere O(K · L), siendo K la cantidad de sumandos y L la longitud máxima de las palabras. Además, utilizamos podas para descartar anticipadamente las asignaciones inválidas y reducir la cantidad de posibilidades exploradas.
+- Espacio O(K · L): almacenamos los sumandos y utilizamos arrays de tamaño constante para controlar las asignaciones, los dígitos utilizados, las restricciones y la mejor solución. La profundidad de la recursión es O(K · L).
+
 

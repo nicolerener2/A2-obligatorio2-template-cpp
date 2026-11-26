@@ -24,5 +24,5 @@
 - Utilicé ChatGPT para comprender mejor cómo funcionan los arrays de tres dimensiones y aclarar dudas sobre la memoización.
 
 ## Ejercicio 10
-- Implementación íntegramente propia, sin fuentes externas.
-
+- Me basé en el código de backtracking de las diapositivas del curso, adaptándolo para resolver el problema columna por columna.
+- Utilicé ChatGPT para aclarar dudas sobre la implementación del backtracking y podas.

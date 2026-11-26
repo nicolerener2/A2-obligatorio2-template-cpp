@@ -2,21 +2,6 @@
 
 **Integrantes:** Nicole Rener (289407), Inés García (356150)
 
-> **Instrucciones** (borrar esta sección antes de entregar): agregar una entrada por
-> cada día trabajado, indicando la fecha y quién trabajó (un integrante o "En conjunto").
-> Registrar el proceso real: ideas exploradas, decisiones y su justificación, partes de
-> implementaciones, bugs encontrados y cómo se corrigieron, resultados de pruebas y dudas
-> abiertas. Si se usó IA ese día, indicar herramienta, consulta y qué se hizo con la
-> respuesta. Una bitácora escrita íntegramente el día de la entrega implica pérdida de puntos.
-
-## AAAA-MM-DD — Nombre
-- Ejemplo: Leí la letra del ejercicio 6. Primera idea: ... pero la restricción de
-  complejidad pide ..., así que ...
-
-## AAAA-MM-DD — En conjunto
-- Ejemplo: Implementamos ... Bug: ... Lo corregimos ...
-- Pasan los casos de prueba 1 a 4 del ejercicio 6.
-
 ## 2026-11-06 - Nicole Rener
 
 Hice el ejercicio 6 completo. Mi primera idea fue utilizar un max heap para extraer los números de mayor a menor. Si había dos iguales, los colocaría en posiciones simétricas del cartel, y guardaría el mayor número sobrante para el centro. Sin embargo, descarté esta alternativa porque las extracciones daban una complejidad total de O(N log N), superior al O(N) solicitado.
@@ -73,3 +58,6 @@ Continué con el ejercicio 10 basándome en el código de backtracking de las di
 Después comencé a implementar el backtracking. Primero pensé en el caso base y me di cuenta de que, si terminé de recorrer todas las columnas y el acarreo es 0, encontré una solución válida. Para procesar cada columna decidí recorrer primero los sumandos e ir acumulando sus valores en una variable. Si una letra ya tiene un dígito asignado, utilizo ese mismo valor. En caso contrario, pruebo los distintos dígitos disponibles y, luego de la llamada recursiva, deshago la asignación para explorar otras posibilidades.
 
 Me costó un poco entender cómo manejar los acarreos, hasta que entendí que podía usar el módulo 10 para obtener el dígito del resultado y la división entera entre 10 para obtener el nuevo acarreo. Esto me permitió evitar probar todos los dígitos para la letra del resultado, ya que solo tengo que comprobar que su valor coincida con el calculado o asignárselo si todavía no tiene uno y cumple las restricciones. Finalmente tuve en cuenta que debía reiniciar los arrays y la variable que indica si encontré una solución para cada acertijo. Consulté ChatGPT para revisar la implementación, verificar que cumpliera con las restricciones de la letra y entender mejor algunas partes del código.
+
+## 2026-11-26 - Nicole Rener
+Ejecuté los casos de prueba para los ejercicios 9 y 10. Los dos pasaron todos los casos disponibles (31/31 y 36/36, respectivamente). 
